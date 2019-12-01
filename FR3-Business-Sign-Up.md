@@ -35,7 +35,7 @@ _**BSU-2.2** The business should be notified via email that the approval process
 
 **BSU-2.3** In case the application is rejected. The status of the sign-up application should be set to **Rejected**. This will mean that we haven't approved the application and won't let the business to sign in. _An appropriate email should be sent to the business email._
 
-**BSU-2.4** In case the application is approved. The status of the sign-up application should be set to **Approved**. This will mean that we approved the application. The next steps will be described in BSU-3.
+**BSU-2.4** In case the application is approved. The status of the sign-up application should be set to **Approved**. This will mean that we approved the application. The next steps will be described in [BSU-3](https://github.com/antonbubel/beer-today/wiki/FR3-Business-Sign-Up#bsu-3-signing-up).
 
 ### BSU-3 Signing Up
 **BSU-3.1** When the **Approved** status is assigned to the application. _The email with a sign-up link should be sent to the business email._
