@@ -1,1 +1,1 @@
-Not yet specified.
+* [FR1 User Types](https://github.com/antonbubel/beer-today/wiki/FR1-User-Types)
