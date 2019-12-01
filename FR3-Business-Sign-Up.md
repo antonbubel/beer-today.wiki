@@ -1,7 +1,7 @@
 ### Overview
 This section describes the business sign up process.
 
-The common flow is present on the scheme:
+The sign-up flow is presented on the scheme:
 [Open in OneDrive](https://1drv.ms/u/s!AvqrUse1typkg0GgWN6kGayYfi9A?e=eRMegD)
 
 ### BSU-1 Business Sign Up Application
