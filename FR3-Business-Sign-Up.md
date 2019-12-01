@@ -1,6 +1,9 @@
 ### Overview
 This section describes the business sign up process.
 
+The common flow is present on the scheme:
+[Open in OneDrive](https://1drv.ms/u/s!AvqrUse1typkg0GgWN6kGayYfi9A?e=eRMegD)
+
 ### BSU-1 Business Sign Up Application
 **BSU-1.1** In order to sign-up, the business should fill up a sign-up application. In the sign-up application, a business should provide the following fields:
 1. First name (required, 50 chars max)
