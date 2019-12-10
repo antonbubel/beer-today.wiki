@@ -2,7 +2,7 @@
 This section describes the business sign up process.
 
 The sign-up flow is presented on the scheme:
-[Open in OneDrive](https://1drv.ms/u/s!AvqrUse1typkg0GgWN6kGayYfi9A?e=eRMegD)
+[Google Drive](https://docs.google.com/drawings/d/1mbZQ8xLcYQa-gDa6dh5-Z-TvTWtR9PdCP7AqTuc2hUw/edit?usp=sharing)
 
 ### BSU-1 Business Sign Up Application
 **BSU-1.1** In order to sign-up, the business should fill up a sign-up application. In the sign-up application, a business should provide the following fields:
