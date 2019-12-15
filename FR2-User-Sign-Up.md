@@ -9,7 +9,7 @@ USU-1.1 To sign-up user should provide the following fields:
 4. Password (required)
 
 ### TODO:
-Investigate what will be appropriate limits for the first, last names, what will be an appropriate password pattern for avoiding any security issues.
+Investigate what will be appropriate limits for the first, last names, what will be an appropriate password pattern for avoiding some security issues.
 
 [StackOverflow question about first name, last name regular expression](https://stackoverflow.com/questions/2385701/regular-expression-for-first-and-last-name)
 
